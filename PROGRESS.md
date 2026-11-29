@@ -24,3 +24,5 @@ Mulai ulang dari fundamental.
 ## Catatan
 - 28 Nov 2026: Buat akun GitHub DreamCode101 dan repo belajar-coding.
 - 28 Nov 2026: Mulai Tahap 1.
+
+- 29 Nov 2026: Paham baca biner, tabel ASCII, huruf kecil = besar + 32. Sisa: desimal ke biner, ord() dan chr() di Python.
