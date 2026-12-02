@@ -10,7 +10,7 @@ Pernah bikin login page dan aplikasi billing ISP (dibantu AI).
 Mulai ulang dari fundamental.
 
 ## Checklist
-- [ ] Tahap 1: Biner, bit, byte, string
+- [x] Tahap 1: Biner, bit, byte, string
 - [ ] Tahap 2: Variabel & tipe data
 - [ ] Tahap 3: If/else & perulangan
 - [ ] Tahap 4: Fungsi
@@ -26,3 +26,5 @@ Mulai ulang dari fundamental.
 - 28 Nov 2026: Mulai Tahap 1.
 
 - 29 Nov 2026: Paham baca biner, tabel ASCII, huruf kecil = besar + 32. Sisa: desimal ke biner, ord() dan chr() di Python.
+
+- 3 Des 2026: Tahap 1 selesai. Bisa biner dua arah, ASCII, ord() dan chr() di Python. Bit = 1 saklar, byte = 8 saklar. String = tipe data teks.
