@@ -28,3 +28,5 @@ Mulai ulang dari fundamental.
 - 29 Nov 2026: Paham baca biner, tabel ASCII, huruf kecil = besar + 32. Sisa: desimal ke biner, ord() dan chr() di Python.
 
 - 3 Des 2026: Tahap 1 selesai. Bisa biner dua arah, ASCII, ord() dan chr() di Python. Bit = 1 saklar, byte = 8 saklar. String = tipe data teks.
+
+- [3 Dea 2026]: Tahap 2 berjalan. Paham variabel (kotak berlabel), tipe data str/int/float/bool, dan Python membaca dari atas ke bawah. Hasil hitungan disimpan saat barisnya dijalankan, tidak ikut berubah kalau variabel lain diganti. Sisa: operator * dan /.
